@@ -1,3 +1,3 @@
 Welcome to the ioriver-telldus wiki!
 
-* Energy Meters
+* [Energy meters](Energy-meters)
