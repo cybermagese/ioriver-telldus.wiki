@@ -1,0 +1,1 @@
+Some devices with both sensor data and methods (example Telldus Switch with energy meter) have the same local id while Live! Id is different.
