@@ -1,0 +1,1 @@
+According to Telldus support #28330 the local api has a recommendet limit of one poll a minute!
